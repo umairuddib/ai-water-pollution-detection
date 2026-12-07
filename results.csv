@@ -1,0 +1,15 @@
+domain,model,accuracy,precision,recall,f1_score,train_seconds,test_rows,r2,rmse,mae
+A_drinking_water,Logistic Regression,0.8031,0.8872,0.8031,0.8316,0.02,1600,,,
+A_drinking_water,KNN (k=5),0.9119,0.9007,0.9119,0.8982,0.01,1600,,,
+A_drinking_water,Naive Bayes,0.8331,0.8794,0.8331,0.8508,0.01,1600,,,
+A_drinking_water,Decision Tree,0.9575,0.9565,0.9575,0.9569,0.09,1600,,,
+A_drinking_water,Random Forest,0.9575,0.9575,0.9575,0.9575,1.95,1600,,,
+A_drinking_water,MLP (Deep Learning),0.9531,0.951,0.9531,0.9508,3.39,1600,,,
+B_river_pollution,Logistic Regression,0.9208,0.9236,0.9208,0.9208,0.04,379,,,
+B_river_pollution,KNN (k=5),0.8232,0.8249,0.8232,0.8225,0.01,379,,,
+B_river_pollution,Naive Bayes,0.7836,0.8112,0.7836,0.7777,0.01,379,,,
+B_river_pollution,Decision Tree,0.9208,0.9211,0.9208,0.9206,0.02,379,,,
+B_river_pollution,Random Forest,0.9525,0.9524,0.9525,0.9524,0.61,379,,,
+B_river_pollution,MLP (Deep Learning),0.9525,0.9528,0.9525,0.9525,1.89,379,,,
+B_river_pollution_regression,Linear Regression,,,,,0.01,379,0.8465,18.85,10.89
+B_river_pollution_regression,Random Forest Regressor,,,,,1.66,379,0.997,2.64,1.63
